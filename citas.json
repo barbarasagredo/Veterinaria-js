@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "pelusa",
+    "edad": "2",
+    "especie": "perro",
+    "color": "gris",
+    "enfermedad": "vomitos"
+  },
+  {
+    "nombre": "almendra",
+    "edad": "3",
+    "especie": "almeja",
+    "color": "coral",
+    "enfermedad": "no se abre"
+  }
+]
